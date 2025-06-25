@@ -1,0 +1,3 @@
+Welcome to the secai wiki!
+
+The dev documentation will be here...
